@@ -2,7 +2,8 @@
 
 | Version | Status | Release Date | Download | Notes |
 | --- | --- | --- | --- | --- |
-| 1.0.40 | ![Latest](https://img.shields.io/badge/Latest-2ea44f?style=flat-square) | 2026-12-19 | [Download APK (GitHub)](https://github.com/Raihan3dart/CarromVoice-App/releases/latest/download/CarromVoice.apk) / [Web Link](https://carromvoice.web.app/CarromVoice.apk) | Signed Android APK release. |
+| 1.0.41 | ![Latest](https://img.shields.io/badge/Latest-2ea44f?style=flat-square) | 2026-12-19 | [Download APK (GitHub)](https://github.com/Raihan3dart/CarromVoice-App/releases/latest/download/CarromVoice.apk) / [Web Link](https://carromvoice.web.app/CarromVoice.apk) | Signed Android APK release. |
+| 1.0.40 | Archived (APK Cleaned) | 2026-12-19 | - | Signed Android APK release. |
 | 1.0.39 | Archived (APK Cleaned) | 2026-12-18 | - | Signed Android APK release. |
 | 1.0.38 | Archived (APK Cleaned) | 2026-12-18 | - | Signed Android APK release. |
 | 1.0.37 | Archived (APK Cleaned) | 2026-12-12 | - | Signed Android APK release. |
